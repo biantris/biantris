@@ -12,10 +12,12 @@ I believe in learning in public: sharing what I learn, documenting technical dec
 
 | Area | Technologies |
 | --- | --- |
-| Frontend | JavaScript, TypeScript, Vue.js, React, Next.js |
-| Backend & APIs | Node.js, Koa, GraphQL, Relay, REST |
-| Data | MongoDB, PostgreSQL |
-| Engineering | Git, automated testing, Docker, API design |
+| Frontend | TypeScript, JavaScript, Vue.js, React, Next.js, Relay, Vite |
+| Backend & APIs | Python, Django, Node.js, Koa, REST APIs, GraphQL |
+| Databases | PostgreSQL, MongoDB |
+| Cloud & containers | Google Cloud Platform (GCP), Docker, Docker Compose |
+| Software engineering | Git, GitHub, GitLab, automated testing, Jest, API design |
+| AI-assisted development | GitHub Copilot, OpenAI Codex |
 | Product & design | UI/UX, Figma |
 
 ## What I'm exploring
