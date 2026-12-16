@@ -1,84 +1,41 @@
-<h1 align="center"> Beatriz Oliveira </h1>
+# Hi, I'm Beatriz Oliveira (biantris) 👋
 
-<div align="center">
-Software Engineer
-    
-*Focused on JavaScript stack*
+**Full-Stack Software Engineer · Open Source Contributor**
 
-I'm just a weird person who wants to change (at least a little) the world for the better, through people and technology 
-</div>
+I build web applications across the frontend and backend, with a background in UI/UX and a focus on software that is maintainable, reliable, and solves real user problems.
 
-<div align="center">
-    <a href="https://twitter.com/intent/follow?screen_name=biantris_">
-        <img src="https://img.shields.io/twitter/follow/biantris_?style=social&logo=twitter"
-        alt="follow on Twitter">
-    </a>
-    <a href="https://www.twitch.tv/biantris">
-    <img alt="Twitch Status" src="https://img.shields.io/twitch/status/biantris?style=social">
-    </a>
-</div>
+I believe in learning in public: sharing what I learn, documenting technical decisions, and contributing to the developer community through open source and technical writing.
 
----
+[LinkedIn](https://www.linkedin.com/in/biantris) · [Dev.to](https://dev.to/beatrizoliveira) · [Medium](https://beatrizoliveiraa.medium.com/) · [More links](https://beacons.ai/biantris)
 
-<div align="right">
-     <a href="https://github.com/biantris">
-        <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=biantris&hide=html&layout=compact&&show_icons=true&line_height=27&langs_count=8&theme=radical"
-        alt="Linguagens mais usadas" align="right">
-    </a>
-</div>
+## Technical background
 
-<!---
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=biantris&langs_count=8&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
--->
+| Area | Technologies |
+| --- | --- |
+| Frontend | JavaScript, TypeScript, Vue.js, React, Next.js |
+| Backend & APIs | Node.js, Koa, GraphQL, Relay, REST |
+| Data | MongoDB, PostgreSQL |
+| Engineering | Git, automated testing, Docker, API design |
+| Product & design | UI/UX, Figma |
 
-Hi my name is Beatriz Oliveira a.k.a [**@biantris**](https://twitter.com/biantris_) \o/ I like and practice a lot the idea with **Learn in Public** in sharing my knowledge with other people through blog posts or articles and open source, always trying to add value to the tech or non-tech community.
+## What I'm exploring
 
-Experience in **Full-Stack Development** with **JavaScript**, **TypeScript**, **Vue**, **React**, **GraphQL**, **Relay**, **MongoDB**, and more technologies, focusing on products aligned with user needs.
+- Software architecture, system design, and distributed systems
+- Cloud-native development with Python, Django, Vue.js, Docker, and Google Cloud
+- AI-assisted software development, code review, and engineering quality
 
-UI&UX Designer with experience in mobile interfaces, desktop, posts, and systems, using Figma as the principal tool.
+## Selected projects
 
-> cv [here](https://www.cvkeep.com/cv/266e7beb0afd30a7b2199fd713d7684b) 📄
+| Project | Description |
+| --- | --- |
+| [CloudTask](https://github.com/biantris/cloud-task) | Work-in-progress project management application with Vue 3, TypeScript, Django, PostgreSQL, and Docker. Exploring a path toward Google Cloud. |
+| [koa-server](https://github.com/biantris/koa-server) | GraphQL backend built with Node.js, Koa, MongoDB, and Jest. |
+| [graphql-relay-web](https://github.com/biantris/graphql-relay-web) | Frontend built with React, Relay, and GraphQL. |
+| [restris](https://github.com/biantris/restris) | REST API implementation using Koa, MongoDB, and Jest. |
+| [braintris](https://github.com/biantris/braintris) | My collection of technical studies, experiments, and learning notes. |
 
-<div align="center">
+## Learning in public
 
-[![Twitter Badge](https://img.shields.io/badge/-Twitter-blue?style=flat-square&logo=Twitter&logoColor=white&link=https://twitter.com/biantris_)](https://twitter.com/biantris_)
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/beatriiz-oliveiraa/)](https://www.linkedin.com/in/beatriiz-oliveiraa/)
-[![Twitch](https://img.shields.io/badge/-Twitch-purple?style=flat-square&logo=Twitch&logoColor=white&link=https://www.twitch.tv/biantris)](https://www.twitch.tv/biantris)
-[![Dev.to](https://img.shields.io/badge/-Dev.to-black?style=flat-square&logo=DevTo&logoColor=white&link=https://dev.to/beatrizoliveira)](https://dev.to/beatrizoliveira)
-[![Medium](https://img.shields.io/badge/-Medium-grey?style=flat-square&logo=Medium&logoColor=white&link=https://beatrizoliveiraa.medium.com/)](https://beatrizoliveiraa.medium.com/)
-[![Patreon](https://img.shields.io/badge/-Patreon-F96854?style=flat-square&logo=Patreon&logoColor=white&link=https://www.patreon.com/beatrizoliveira)](https://www.patreon.com/beatrizoliveira)
-[![Gitlab Badge](https://img.shields.io/badge/-Gitlab-F6C600?style=flat-square&logo=Gitlab&logoColor=white&link=https://gitlab.com/BeatrizOliveira250)](https://gitlab.com/BeatrizOliveira250)
-[![Stackoverflow Badge](https://img.shields.io/badge/-Stackoverflow-4CA143?style=flat-square&logo=Stackoverflow&logoColor=white&link=https://pt.stackoverflow.com/users/198568/beatriz-oliveira)](https://pt.stackoverflow.com/users/198568/beatriz-oliveira)
+I enjoy writing about software engineering, experimenting with new technologies, and sharing practical insights with other developers.
 
- </div>
-
-----
- 
- <div align="left">
-    
- <details>
- <summary><b>PROJECTS</b></summary>
-    
- [**braintris**](https://github.com/biantris/braintris): Repositories that contain everything I've created and studied
- 
- [**koa-server**](https://github.com/biantris/koa-server): Back-end project is a NodeJS(KoaJS) server with MongoDB(Mongoose), GraphQL(Relay) and Jest Tests
-
- [**graphql-relay-web**](https://github.com/biantris/graphql-relay-web): Front-end build with React, Relay and GraphQL
- 
- [**restris**](https://github.com/biantris/restris): Functional Backend implementation of REST API with NodeJS(KoaJS) MongoDB and Jest Tests
- 
-</summary>
-</details>
- 
- <details>
- <summary><b>WORKING ON</b></summary>
-  soon... 
- </summary>
- </details>
-
----
-<!---
- <p> Feel free to support me in creating quality content through Patreon: </p>
-    <a href="https://patreon.com/beatrizoliveira"><img src="https://img.shields.io/endpoint.svg?url=https%3A%2F%2Fshieldsio-patreon.vercel.app%2Fapi%3Fusername%3Dbeatrizoliveira%26type%3Dpatrons&style=flat-square" alt="Support me on Patreon" /></a>
-    --->
-</div>
+Explore my [repositories](https://github.com/biantris?tab=repositories), read my [articles on Dev.to](https://dev.to/beatrizoliveira), or connect with me on [LinkedIn](https://www.linkedin.com/in/biantris).
